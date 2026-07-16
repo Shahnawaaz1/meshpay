@@ -1,4 +1,6 @@
-# UPI Offline Mesh — Demo
+# MeshPay – Secure Offline Payment System
+
+**🌐 Live Demo:** https://meshpay-r0dx.onrender.com
 
 A Spring Boot backend that demonstrates **offline UPI payments routed through a Bluetooth-style mesh network**. You're in a basement with zero connectivity. You send your friend ₹500. Your phone encrypts the payment, broadcasts it to nearby phones, and the packet hops device-to-device until *some* phone walks outside, gets 4G, and silently uploads it to this backend. The backend decrypts, deduplicates, and settles.
 
@@ -56,13 +58,15 @@ The first run downloads Maven (~10 MB) and all dependencies (~80 MB) — give it
 ./mvnw spring-boot:run
 ```
 
-### Open the dashboard
+## Live Demo
 
-Once you see `Started UpiMeshApplication in X.XXX seconds`, open:
+🚀 https://meshpay-r0dx.onrender.com
 
-**http://localhost:8080**
+## Local Development
 
-You'll get a dark dashboard with everything you need to drive the demo.
+Run the application and open:
+
+http://localhost:8080
 
 ### Stop the server
 
